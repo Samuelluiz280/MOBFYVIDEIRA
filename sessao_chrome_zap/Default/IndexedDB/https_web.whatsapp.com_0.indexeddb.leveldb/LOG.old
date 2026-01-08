@@ -1,0 +1,40 @@
+2026/01/08-11:43:12.273 5fc Reusing MANIFEST c:\Users\samuel.oliveira\Desktop\GG-Samuka\Moby Videira\sessao_chrome_zap\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/08-11:43:12.276 5fc Recovering log #531
+2026/01/08-11:43:12.326 5fc Reusing old log c:\Users\samuel.oliveira\Desktop\GG-Samuka\Moby Videira\sessao_chrome_zap\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000531.log 
+2026/01/08-11:43:13.287 de0 Level-0 table #548: started
+2026/01/08-11:43:13.328 de0 Level-0 table #548: 625769 bytes OK
+2026/01/08-11:43:13.329 de0 Delete type=0 #531
+2026/01/08-11:43:13.335 54a0 Manual compaction at level-0 from '\x00*\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00+\x00\x00\x00' @ 0 : 0; will stop at '\x00*\x00\x00\x05' @ 2562377 : 1
+2026/01/08-11:43:13.336 54a0 Compacting 1@0 + 1@1 files
+2026/01/08-11:43:13.373 54a0 Generated table #549@0: 12646 keys, 292736 bytes
+2026/01/08-11:43:13.386 54a0 Generated table #550@0: 440 keys, 8752 bytes
+2026/01/08-11:43:13.386 54a0 Compacted 1@0 + 1@1 files => 301488 bytes
+2026/01/08-11:43:13.387 54a0 compacted to: files[ 0 2 16 0 0 0 0 ]
+2026/01/08-11:43:13.388 54a0 Delete type=2 #548
+2026/01/08-11:43:13.397 54a0 Manual compaction at level-0 from '\x00*\x00\x00\x05' @ 2562377 : 1 .. '\x00+\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/08-11:43:13.459 5fc Compacting 1@1 + 10@2 files
+2026/01/08-11:43:13.586 5fc Generated table #551@1: 51292 keys, 2310751 bytes
+2026/01/08-11:43:13.648 5fc Generated table #552@1: 3167 keys, 2149106 bytes
+2026/01/08-11:43:13.705 5fc Generated table #553@1: 3674 keys, 2149148 bytes
+2026/01/08-11:43:13.839 5fc Generated table #554@1: 30773 keys, 2230644 bytes
+2026/01/08-11:43:13.933 5fc Generated table #555@1: 20996 keys, 2180465 bytes
+2026/01/08-11:43:14.034 5fc Generated table #556@1: 42365 keys, 2180264 bytes
+2026/01/08-11:43:14.195 5fc Generated table #557@1: 116819 keys, 2268511 bytes
+2026/01/08-11:43:14.380 5fc Generated table #558@1: 117601 keys, 2268712 bytes
+2026/01/08-11:43:14.548 5fc Generated table #559@1: 117462 keys, 2268602 bytes
+2026/01/08-11:43:14.788 5fc Generated table #560@1: 117692 keys, 2270166 bytes
+2026/01/08-11:43:14.804 5fc Generated table #561@1: 5131 keys, 98476 bytes
+2026/01/08-11:43:14.804 5fc Compacted 1@1 + 10@2 files => 22374845 bytes
+2026/01/08-11:43:14.807 5fc compacted to: files[ 0 1 17 0 0 0 0 ]
+2026/01/08-11:43:14.808 5fc Delete type=2 #534
+2026/01/08-11:43:14.808 5fc Delete type=2 #535
+2026/01/08-11:43:14.808 5fc Delete type=2 #536
+2026/01/08-11:43:14.808 5fc Delete type=2 #537
+2026/01/08-11:43:14.809 5fc Delete type=2 #538
+2026/01/08-11:43:14.809 5fc Delete type=2 #539
+2026/01/08-11:43:14.809 5fc Delete type=2 #540
+2026/01/08-11:43:14.809 5fc Delete type=2 #541
+2026/01/08-11:43:14.809 5fc Delete type=2 #542
+2026/01/08-11:43:14.810 5fc Delete type=2 #543
+2026/01/08-11:43:14.810 5fc Delete type=2 #544
+2026/01/08-11:43:14.810 5fc Delete type=2 #549

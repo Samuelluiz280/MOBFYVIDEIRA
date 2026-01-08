@@ -1,0 +1,66 @@
+2026/01/08-11:46:32.615 6a34 Reusing MANIFEST c:\Users\samuel.oliveira\Desktop\GG-Samuka\Moby Videira\sessao_chrome_zap\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/08-11:46:32.617 6a34 Recovering log #547
+2026/01/08-11:46:32.673 6a34 Reusing old log c:\Users\samuel.oliveira\Desktop\GG-Samuka\Moby Videira\sessao_chrome_zap\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000547.log 
+2026/01/08-11:46:33.313 6140 Level-0 table #564: started
+2026/01/08-11:46:33.342 6140 Level-0 table #564: 549059 bytes OK
+2026/01/08-11:46:33.344 6140 Delete type=0 #547
+2026/01/08-11:46:33.351 6140 Manual compaction at level-0 from '\x00+\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00,\x00\x00\x00' @ 0 : 0; will stop at '\x00+\x00\x00\x05' @ 2582101 : 1
+2026/01/08-11:46:33.351 6140 Compacting 1@0 + 1@1 files
+2026/01/08-11:46:33.384 6140 Generated table #565@0: 11556 keys, 261502 bytes
+2026/01/08-11:46:33.398 6140 Generated table #566@0: 442 keys, 8805 bytes
+2026/01/08-11:46:33.399 6140 Compacted 1@0 + 1@1 files => 270307 bytes
+2026/01/08-11:46:33.399 6140 compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/01/08-11:46:33.400 6140 Manual compaction at level-0 from '\x00+\x00\x00\x05' @ 2582101 : 1 .. '\x00,\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/08-11:46:33.447 6a34 Compacting 1@1 + 5@2 files
+2026/01/08-11:46:33.576 6a34 Generated table #567@1: 53295 keys, 2312915 bytes
+2026/01/08-11:46:33.733 6a34 Generated table #568@1: 3155 keys, 2149967 bytes
+2026/01/08-11:46:33.964 6a34 Generated table #569@1: 3683 keys, 2150144 bytes
+2026/01/08-11:46:34.288 6a34 Generated table #570@1: 30050 keys, 2227653 bytes
+2026/01/08-11:46:34.462 6a34 Generated table #571@1: 22028 keys, 2184873 bytes
+2026/01/08-11:46:34.485 6a34 Generated table #572@1: 239 keys, 84584 bytes
+2026/01/08-11:46:34.486 6a34 Compacted 1@1 + 5@2 files => 11110136 bytes
+2026/01/08-11:46:34.487 6a34 compacted to: files[ 0 1 18 0 0 0 0 ]
+2026/01/08-11:46:34.488 6a34 Delete type=2 #550
+2026/01/08-11:46:34.488 6a34 Delete type=2 #551
+2026/01/08-11:46:34.488 6a34 Delete type=2 #552
+2026/01/08-11:46:34.489 6a34 Delete type=2 #553
+2026/01/08-11:46:34.489 6a34 Delete type=2 #554
+2026/01/08-11:46:34.489 6a34 Delete type=2 #555
+2026/01/08-11:46:34.489 6a34 Delete type=2 #564
+2026/01/08-11:46:34.489 6a34 Delete type=2 #565
+2026/01/08-11:48:57.066 6a34 Level-0 table #574: started
+2026/01/08-11:48:57.091 6a34 Level-0 table #574: 1134920 bytes OK
+2026/01/08-11:48:57.092 6a34 Delete type=0 #563
+2026/01/08-11:48:58.469 6140 Compacting 1@0 + 1@1 files
+2026/01/08-11:48:58.501 6140 Generated table #575@0: 20634 keys, 480029 bytes
+2026/01/08-11:48:58.511 6140 Generated table #576@0: 495 keys, 9677 bytes
+2026/01/08-11:48:58.511 6140 Compacted 1@0 + 1@1 files => 489706 bytes
+2026/01/08-11:48:58.512 6140 compacted to: files[ 0 2 18 0 0 0 0 ]
+2026/01/08-11:48:58.513 6140 Delete type=2 #566
+2026/01/08-11:48:58.513 6140 Delete type=2 #574
+2026/01/08-11:48:58.748 6a34 Compacting 1@1 + 11@2 files
+2026/01/08-11:48:58.801 6a34 Generated table #577@1: 56522 keys, 2326650 bytes
+2026/01/08-11:48:58.839 6a34 Generated table #578@1: 3150 keys, 2149695 bytes
+2026/01/08-11:48:58.872 6a34 Generated table #579@1: 3676 keys, 2150575 bytes
+2026/01/08-11:48:58.935 6a34 Generated table #580@1: 28495 keys, 2221942 bytes
+2026/01/08-11:48:59.000 6a34 Generated table #581@1: 24168 keys, 2194222 bytes
+2026/01/08-11:48:59.048 6a34 Generated table #582@1: 28866 keys, 2163155 bytes
+2026/01/08-11:48:59.135 6a34 Generated table #583@1: 116810 keys, 2269602 bytes
+2026/01/08-11:48:59.213 6a34 Generated table #584@1: 117537 keys, 2269744 bytes
+2026/01/08-11:48:59.302 6a34 Generated table #585@1: 117463 keys, 2269769 bytes
+2026/01/08-11:48:59.369 6a34 Generated table #586@1: 117714 keys, 2269304 bytes
+2026/01/08-11:48:59.384 6a34 Generated table #587@1: 14658 keys, 281881 bytes
+2026/01/08-11:48:59.384 6a34 Compacted 1@1 + 11@2 files => 22566539 bytes
+2026/01/08-11:48:59.385 6a34 compacted to: files[ 0 1 18 0 0 0 0 ]
+2026/01/08-11:48:59.385 6a34 Delete type=2 #556
+2026/01/08-11:48:59.385 6a34 Delete type=2 #557
+2026/01/08-11:48:59.385 6a34 Delete type=2 #558
+2026/01/08-11:48:59.386 6a34 Delete type=2 #559
+2026/01/08-11:48:59.386 6a34 Delete type=2 #560
+2026/01/08-11:48:59.386 6a34 Delete type=2 #567
+2026/01/08-11:48:59.386 6a34 Delete type=2 #568
+2026/01/08-11:48:59.386 6a34 Delete type=2 #569
+2026/01/08-11:48:59.386 6a34 Delete type=2 #570
+2026/01/08-11:48:59.386 6a34 Delete type=2 #571
+2026/01/08-11:48:59.387 6a34 Delete type=2 #572
+2026/01/08-11:48:59.387 6a34 Delete type=2 #575
